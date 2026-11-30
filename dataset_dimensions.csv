@@ -1,0 +1,7 @@
+Dataset,Rows,Columns,Main Purpose
+brackets.csv,363,11,Tournament and event information
+players.csv,59375,5,Player identity information
+entrants.csv,59375,4,Tournament entrants and placements
+sets.csv,129791,9,Match-set results and tournament rounds
+games.csv,150950,7,Individual game results
+character_picks.csv,297802,8,Character selections by player and game

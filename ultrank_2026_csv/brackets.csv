@@ -1,0 +1,364 @@
+event_id,event_name,event_slug,tournament_id,tournament_name,start_at_unix,event_state,tier,region,listed_date,entrant_count
+1302785,Ultimate Singles,tournament/scarlet-classic-xi-1000-pot-bonus/event/ultimate-singles,752512,Scarlet Classic XI | $1000 Pot Bonus,1777752000,COMPLETED,B,Tristate,May 2nd-3rd,90
+1309613,SSBU Singles 1v1,tournament/castle-siege-aschaffenburg-3/event/ssbu-singles-1v1,755847,Castle Siege Aschaffenburg,1787387400,COMPLETED,B,South Germany,August 22nd,160
+1311044,Super Smash Bros Ultimate Singles ($500 POT BONUS),tournament/all-in-2-1-000-pot-bonus/event/super-smash-bros-ultimate-singles-500-pot-bonus,756538,"ALL IN 2 ($1,000 POT BONUS)",1790460000,COMPLETED,C,Great Basin (Nevada),September 26th,73
+1349522,Ultimate Singles (Bo5),tournament/almost-heaven-7-1000-pot-bonus/event/ultimate-singles-bo5,775185,Almost Heaven 7 ($1000 POT BONUS),1775318400,COMPLETED,B,Great Lakes East (West Virginia),April 4th,121
+1377553,ULTIMATE SINGLES WATERFALL,tournament/icebreaker-ii/event/ultimate-singles-waterfall,788908,ICEBREAKER II,1766260800,COMPLETED,C,Texas,"December 20th, 2025",68
+1396938,Ultimate Singles,tournament/helheim-2000-pot-bonus/event/ultimate-singles,798267,Helheim ($2000 Pot Bonus),1774708200,COMPLETED,B,Great Lakes East (Ohio),March 28th-29th,196
+1397588,Ultimate Exam Singles (Up to $800 Pot Bonus),tournament/the-hokage-exams-2/event/ultimate-exam-singles-up-to-800-pot-bonus,798591,The Hokage Exams 2,1768681800,COMPLETED,C,Texas,January 17th,154
+1404908,Smash Ultimate Singles (1v1) - Open Bracket,tournament/midwest-battleground-2026/event/smash-ultimate-singles-1v1-open-bracket,802110,Midwest Battleground 2026,1772913600,COMPLETED,C,Great Lakes West (Illinois),March 6th-8th,128
+1414187,Ultimate Singles (Saturday & Sunday),tournament/afterburner-2026/event/ultimate-singles-saturday-sunday,806744,Afterburner 2026,1768575600,COMPLETED,A,Great Lakes East (Indiana),January 17th-18th,325
+1421380,Ultimate Singles,tournament/cavalier-clash-7-1950-pot-bonus/event/ultimate-singles,810185,Cavalier Clash 7 | $1950+ POT BONUS,1770472800,COMPLETED,S,MD/VA (Virginia),February 7th-8th,318
+1424385,Ultimate Singles,tournament/genesis-x3/event/ultimate-singles,756975,Genesis X3,1771011000,COMPLETED,P,NorCal,February 14th-15th,790
+1424760,Ultimate Smash Singles,tournament/don-t-drown-in-pools-2026/event/ultimate-smash-singles,811862,Don´t Drown in Pools 2026,1774706400,COMPLETED,C,Dominican Republic,March 28th-29th,138
+1428416,Ultimate Singles,tournament/let-s-make-big-moves-2026-7/event/ultimate-singles,813640,Let's Make BIG Moves 2026,1769274000,COMPLETED,S+,Tristate (New York),January 24th-25th,926
+1429855,Super Smash Bros. Ultimate - Singles,tournament/bread-basket-rising/event/super-smash-bros-ultimate-singles,814345,Bread Basket: Rising,1778947200,COMPLETED,C,Alberta,May 16th-17th,118
+1434517,Ultimate Singles,tournament/showtime-nepa-smash-regional-2026/event/ultimate-singles,816674,SHOWTIME - NEPA SMASH REGIONAL 2026,1769972400,COMPLETED,C,Great Lakes West (Pennsylvania),February 1st,82
+1440883,Ultimate Singles,tournament/undiscovered-realm-comic-con-2026/event/ultimate-singles,819889,Undiscovered Realm Comic Con 2026,1781355600,COMPLETED,C,Tristate (New York),June 13th-14th,65
+1441911,Smash Ultimate Singles,tournament/smash-party-baja-sur-2026/event/smash-ultimate-singles,820388,SMASH PARTY BAJA SUR 2026,1791680400,COMPLETED,C,Baja California,October 10th,64
+1446293,Ultimate Apex Series Finale,tournament/ultimate-apex-series-ii-natural-selection/event/ultimate-apex-series-finale,822605,Ultimate Apex Series II: Natural Selection,1785110400,COMPLETED,B+,Southern California,July 25th-26th,32
+1449590,Super Smash Bros. Ultimate,tournament/vi-kuaishou-fightclub-championship-vi-nansha/event/super-smash-bros-ultimate,824250,快手王者之战VI · 南沙丨KUAISHOU FIGHTCLUB CHAMPIONSHIP VI · NANSHA,1766203200,COMPLETED,B,Southern China,"December 20th, 2025",127
+1452997,Zenkoku Taikai 4 - Ultimate Singles,tournament/zenkoku-taikai-4/event/zenkoku-taikai-4-ultimate-singles,825950,Zenkoku Taikai 4,1769868000,COMPLETED,B,Central Chile,January 31st-February 1st,200
+1461437,Ultimate Singles,tournament/campus-clash-3-barrage/event/ultimate-singles,830190,Campus Clash 3: BARRAGE!,1771700400,COMPLETED,B,Ontario,February 21st,160
+1462269,Ultimate Singles,tournament/flash-flood/event/ultimate-singles,813787,Flash Flood,1772298000,COMPLETED,A,Great Lakes West (Illinois),February 28th,273
+1465899,"Smash Ultimate Singles ($10,000 Prize Pool)",tournament/lvl-up-expo-2026-1/event/smash-ultimate-singles-10-000-prize-pool,832345,LVL UP EXPO 2026,1777143600,COMPLETED,P,Southwest (Nevada),April 25th-27th,704
+1466987,grand slum,tournament/-2739/event/grand-slum,832882,第１８回グランドスラム,1766883600,COMPLETED,A,Chūbu (Aichi Prefecture),"December 28th, 2025",284
+1473240,Ultimate Singles ($500+ Pot Bonus),tournament/smash-valley-the-last-dance-1000-pot-bonus/event/ultimate-singles-500-pot-bonus,836061,Smash Valley: The Last Dance ($1000+ Pot Bonus),1772301600,COMPLETED,C,Great Lakes East (Pennsylvania),February 28th,149
+1475520,Singles [SA + SU],tournament/nrw-cup-major-2026/event/singles-sa-su,837248,NRW Cup Major 2026,1775894400,COMPLETED,B,West Germany,April 11th-12th,302
+1481274,Ultimate Singles,tournament/ragnarok-origins/event/ultimate-singles,840171,Ragnarok: Origins,1768068000,COMPLETED,B,Northwest Mexico (Chihuahua),January 10th,256
+1483810,Ultimate Singles,tournament/splashborg-resort/event/ultimate-singles,841348,Splashborg Resort,1768039200,COMPLETED,C,Norway,January 10th-11th,85
+1485537,Ultimate Singles,tournament/citadel-2-1/event/ultimate-singles,842323,Citadel #2,1768640400,COMPLETED,B,Central France,January 17th-18th,165
+1487369,[MAIN] 1v1 SSBU,tournament/smashdown-double-or-nothing/event/main-1v1-ssbu,843248,SmashDown : Double or Nothing,1768037400,COMPLETED,B,Northwest France,January 10th,150
+1490262,LIMIT/SINGLES,tournament/limit-break-dx-300-pot-bonus-27-years-of-leaf-happy-birthday/event/limit-singles,844682,"LIMIT/BREAK DX ($300 POT BONUS) [27 Years of Leaf, Happy Birthday!)",1766291400,COMPLETED,C,SoCal,"December 20th, 2025",64
+1491495,Swiss + Playoffs,tournament/vars-ultimate-summit-1-the-return-of-smash-summit/event/swiss-playoffs,845366,Vars Ultimate Summit #1 - The Return Of Smash Summit,1769112000,COMPLETED,A+,Tristate (New Jersey),January 22nd,38
+1492154,"Ultimate Singles ($5,000 POT BONUS)",tournament/comicpalooza-fight-club-2026-3/event/ultimate-singles-5-000-pot-bonus,845701,Comicpalooza Fight Club 2026,1779559200,COMPLETED,B+,Texas,May 23rd-24th,151
+1493422,Super Smash Bros. Ultimate - Singles,tournament/get-on-my-level-2026-canadian-fighting-game-championships/event/super-smash-bros-ultimate-singles,846324,Get On My Level 2026 - Canadian Fighting Game Championships,1785596400,COMPLETED,S,Ontario,July 31st-August 2nd,512
+1495798,Ultimate Singles,tournament/the-roundtable-8/event/ultimate-singles,847518,The Roundtable 8,1769878800,COMPLETED,C,Tristate (New Jersey),January 31st,85
+1496833,Ultimate Singles (1v1): $1600+ prize pool,tournament/set-count-exe/event/ultimate-singles-1v1-1600-prize-pool,847964,Set Count.exe,1773514800,COMPLETED,B,Texas,March 14th,175
+1497561,Singles,tournament/mission-complete-iii-philly-smash-regional-event/event/singles,848355,Mission Complete III - Philly Smash Regional Event,1768077000,COMPLETED,C,Tristate (Pennsylvania),January 10th,85
+1497573,Ultimate 1v1/Singles,tournament/tomorrowlan-2026/event/ultimate-1v1-singles,848358,TomorrowLAN 2026,1772895600,COMPLETED,C,New Brunswick,March 7th-8th,120
+1499136,スマブラSP 1on1 トーナメント,tournament/2-156/event/sp-1on1,849150,第2回スマフェス,1767484800,COMPLETED,B,Kansai (Osaka Prefecture),January 4th,128
+1499515,Ultimate Singles,tournament/middleground-2026/event/ultimate-singles,849339,Middleground 2026,1774114200,COMPLETED,C,Ontario,March 21st,93
+1500345,Ultimate Singles,tournament/oh-bai-toh-ri-3/event/ultimate-singles,849797,桜梅桃李 第参幕/OH-BAI-TOH-RI 3,1766278800,COMPLETED,A,Kansai (Osaka Prefecture),"December 21st, 2025",240
+1500638,Super Smash Bros. Ultimate - Main Bracket (Singles) [SUNDAY],tournament/pataka-2026/event/super-smash-bros-ultimate-main-bracket-singles-sunday,849963,Pataka 2026,1768770000,COMPLETED,C,British Columbia,January 18th,91
+1501213,Ultimate Singles,tournament/tripoint-smash-the-finale/event/ultimate-singles,850279,Tripoint Smash: The Finale,1766194200,COMPLETED,C,Great Lakes West (Illinois),"December 19th, 2025",173
+1503159,Shizutona#12,tournament/12-42/event/shizutona-12,851314,しずトナ#12,1768003200,COMPLETED,C,Chūbu (Shizuoka Prefecture),January 10th,110
+1503441,Ultimate Singles,tournament/riptide-2026-4/event/ultimate-singles,851461,Riptide 2026,1789228800,COMPLETED,S+,Great Lakes East (Ohio),September 11th-13th,1024
+1503618,Ultimate Singles,tournament/the-zou-7-750-in-pot-bonuses/event/ultimate-singles,851542,The Zou 7 ($750 in Pot Bonuses),1769871600,COMPLETED,C,Heartland South (Missouri),January 31st,135
+1503683,Smash Ultimate - The Game Expo,tournament/the-game-expo-2026-fgc-fighting-games-tournament/event/smash-ultimate-the-game-expo,851563,The Game Expo 2026 FGC (Fighting Games Tournament),1773446400,COMPLETED,C,Victoria,March 14th-15th,103
+1503864,Singles,tournament/dr-insanos-bonfire-3/event/singles,851662,Dr Insanos Bonfire 3,1770750000,COMPLETED,B+,MD/VA (Virginia),February 10th,25
+1503940,シングルス / Singles,tournament/15-kagaribi-15/event/singles,851706,篝火#15/KAGARIBI#15,1777784400,COMPLETED,SP,Kantō (Chiba Prefecture),May 3rd-5th,2814
+1504547,Singles,tournament/vertex-style/event/singles,838777,Vertex Style,1766197800,COMPLETED,B,Kantō (Tokyo Prefecture),"December 20th, 2025",128
+1504649,Ultimate Singles,tournament/house-of-m-2026-550-pot-bonus/event/ultimate-singles,851858,HOUSE OF M 2026 ($550 Pot Bonus),1774722600,COMPLETED,C,Great Lakes East (Pennsylvania),March 28th,77
+1504904,Ultimate Singles,tournament/stargate-classic-400-pot-bonus-holiday-party-ugly-sweater-contest/event/ultimate-singles,852199,STARGATE CLASSIC $400+ Pot Bonus! HOLIDAY PARTY & UGLY SWEATER CONTEST!,1766880000,COMPLETED,B,Tristate (New Jersey),"December 27th, 2025",118
+1505022,Smash Ultimate Singles,tournament/zenith-7-2/event/smash-ultimate-singles,852275,Zenith 7,1773511200,COMPLETED,B,Carolinas (North Carolina),March 14th,190
+1508537,Smash Ultimate Singles,tournament/albion-arena/event/smash-ultimate-singles,854105,Albion Arena,1779530400,COMPLETED,C,Southern England,May 23rd-24th,164
+1508836,singles tournament,tournament/18-9/event/singles-tournament,854251,とんスマ#18,1766280600,COMPLETED,C,Tōhoku (Miyagi Prefecture),"December 21st, 2025",84
+1509475,Ultimate Singles,tournament/go-for-gold-2026/event/ultimate-singles,854587,Go For Gold 2026,1774724400,COMPLETED,C,Heartland North (Minnesota),March 28th,202
+1510378,SP 1on1トーナメント,tournament/50-kurobra50/event/sp-1on1,855105,第50回クロブラ/神奈川スマブラ対戦会クロブラ/Kurobra50,1766883600,COMPLETED,B,Kantō (Kanagawa Prefecture),"December 28th, 2025",142
+1512647,Ultimate Singles,tournament/queen-2025/event/ultimate-singles,856274,Queen 2025,1766260800,COMPLETED,B,Tristate (New Jersey),"December 20th, 2025",128
+1512776,Ultimate Singles,tournament/rise-and-shine-8-twas-the-smash-before-christmas/event/ultimate-singles,856334,Rise and Shine 8 - Twas The Smash Before Christmas,1766365200,COMPLETED,C,Tristate (New Jersey),"December 21st, 2025",24
+1514406,DK11 Singles,tournament/desert-knights-11/event/dk11-singles,857199,Desert Knights 11,1769173140,COMPLETED,C,Saudi Arabia,January 23rd,32
+1516111,Ultimate Singles,tournament/soar-3/event/ultimate-singles,858127,SOAR 3,1792260000,COMPLETED,C,Florida,October 17th,151
+1516664,GLS 200 Singles,tournament/game-lab-smash-200/event/gls-200-singles,858380,Game Lab Smash #200,1768102200,COMPLETED,C,SoCal,January 10th,96
+1517605,1vs1 - Super Smash Bros. Ultimate,tournament/gamescom-lan-x-cgn-open-2026/event/1vs1-super-smash-bros-ultimate,858441,gamescom lan x CGN Open 2026,1774087200,COMPLETED,B+,West Germany,March 21st-22nd,290
+1517744,Ultimate Singles,tournament/on-tap-7-1/event/ultimate-singles,858953,On Tap 7,1767459600,COMPLETED,C,I/G Southeast (Alabama),January 3rd,76
+1517781,Super Smash Bros. Ultimate,tournament/ceo-2026/event/super-smash-bros-ultimate,858962,CEO 2026,1786737600,COMPLETED,B,Florida,August 14th-16th,324
+1517822,Super Smash Bros. Ultimate - Singles,tournament/momocon-2026-5/event/super-smash-bros-ultimate-singles,858978,MomoCon 2026,1779480000,COMPLETED,A,Georgia,May 21st-24th,453
+1518102,FlyHigh!! 192人トーナメント 埼玉県熊谷市スマブラ大会,tournament/flyhigh-21-192-1227/event/flyhigh-192,859123,FlyHigh!!#21 192人トーナメント 埼玉県大宮スマブラ大会1227,1766782800,COMPLETED,B,Kantō (Saitama Prefecture),"December 27th, 2025",191
+1518414,Singles Pro,tournament/worst-of-the-west-12/event/singles-pro,859288,Worst of the West #12,1766347200,COMPLETED,B,Baja California,"December 21st, 2025",165
+1519070,Ultimate Singles,tournament/royal-court-2/event/ultimate-singles,859617,Royal Court 2,1768687200,COMPLETED,C,Baja California,January 17th,48
+1519683,SSBU,tournament/l-hay-e-games-2026/event/ssbu,859966,L'hay e games 2026,1769248800,COMPLETED,C,Central France,January 24th,124
+1520649,Brave The World (1v1),tournament/brave-the-world-2/event/brave-the-world-1v1,860473,Brave The World #2,1771660800,COMPLETED,B,Central France,February 21st-22nd,256
+1521546,Ultimate Singles,tournament/sweet-spot-x/event/ultimate-singles,860958,Sweet Spot X,1773511200,COMPLETED,B,Heartland South (Kansas),March 14th-15th,235
+1521877,Ultimate Singles [Sunday],tournament/gourmet-bash-5-the-last-course/event/ultimate-singles-sunday,861127,Gourmet Bash 5: The Last Course,1773597600,COMPLETED,C,Ontario,March 15th,75
+1522516,Smash Ultimate Singles,tournament/itd-gran-nacional-2/event/smash-ultimate-singles,848187,ITD Gran Nacional 2,1773507600,COMPLETED,B,Peru,March 14th-15th,129
+1523292,SP - Singles,tournament/delta-open/event/sp-singles,861890,DELTA×西武撃 Open,1776479400,COMPLETED,S+,Kantō (Tokyo Prefecture),April 18th-19th,545
+1523403,予選あり1on1トーナメント,tournament/65-sp-1/event/1on1,861949,第65回スマバトSP,1768096800,COMPLETED,A,Kansai (Osaka Prefecture),January 11th,242
+1523915,Ultimate Singles Bracket,tournament/encore-smash-monthly-51-250-pot-bonus/event/ultimate-singles-bracket,862214,Encore Smash Monthly #51 - $250 Pot Bonus,1767456000,COMPLETED,C,Tristate (New York),January 3rd,80
+1524021,SSBU - Singles 1v1,tournament/dead-zone-3-1/event/ssbu-singles-1v1,862296,DEAD ZONE #3,1775293200,COMPLETED,B,Central France,April 4th-5th,138
+1525024,Ultimate Singles,tournament/l-oracle/event/ultimate-singles,862878,L'Oracle,1774688400,COMPLETED,B,Southern France,March 28th-29th,270
+1525205,Ultimate Singles,tournament/xperion-smash-royale/event/ultimate-singles,862997,XPERION Smash Royale,1768640400,COMPLETED,C,North Germany,January 17th,97
+1527110,Ultimate Singles,tournament/arcade-time-knockout-smash-brothers-tournament-with-hungrybox/event/ultimate-singles,864070,Arcade Time Knockout Smash Brothers Tournament With Hungrybox,1768266000,COMPLETED,C,Florida,January 12th,195
+1527656,1on1 Main event,tournament/5-80/event/1on1-main-event,864366,兵庫大対戦会#5,1768698000,COMPLETED,B,Kansai (Hyogo Prefecture),January 18th,106
+1527900,1on1 tournament,tournament/-2863/event/1on1-tournament,864503,第５回あのあのブラザーズ,1771718400,COMPLETED,A,Chūbu (Aichi Prefecture),February 22nd,254
+1528018,Singles Tournament,tournament/top-2-maesuma-top-2/event/singles-tournament,864585,マエスマ'TOP#2 / Maesuma’TOP#2,1769823000,COMPLETED,S+,Kansai (Osaka Prefecture),January 31st-February 1st,572
+1528682,The Nutmeg Circuit Finale,tournament/the-nutmeg-circuit-lcq-finale/event/the-nutmeg-circuit-finale,864909,The Nutmeg Circuit LCQ + Finale,1782682200,COMPLETED,C,New England (Connecticut),June 28th,29
+1528911,Ultimate Singles,tournament/stargate-classic-2-up-to-1000-pot-bonus-new-years-hot-cocoa-provided/event/ultimate-singles,865037,STARGATE CLASSIC #2 up to $1000 Pot Bonus! New Years Hot Cocoa Provided!,1767396660,COMPLETED,C,Tristate (New Jersey),January 2nd,71
+1531257,Smash Bros. Ultimate - Singles,tournament/s-factor-x3/event/smash-bros-ultimate-singles,866147,S Factor X3,1784390400,COMPLETED,S+,East Mexico (Puebla),July 18th-19th,1325
+1532440,Singles,tournament/to-win-4/event/singles,866774,TO WIN#4,1768575600,COMPLETED,B,Kantō (Tokyo Prefecture),January 17th,64
+1532493,Ultimate Singles,tournament/super-fusion-1-the-fusion-supermajor/event/ultimate-singles,866801,Super Fusion #1 - The Fusion Supermajor,1774123200,COMPLETED,B,Tristate (New Jersey),March 21st-22nd,139
+1533309,Ultimate Singles,tournament/massachusetts-battle-of-top-academics-6/event/ultimate-singles,867212,Massachusetts Battle of Top Academics 6,1771797600,COMPLETED,C,New England (Massachusetts),February 21st-22nd,144
+1533615,Ultimate Singles,tournament/mash-harder-14/event/ultimate-singles,867362,Mash Harder 14,1770490800,COMPLETED,C,New England (Massachusetts),February 7th,133
+1533998,Super Smash Bros. Ultimate - Singles,tournament/gatorlan-spring-2026/event/super-smash-bros-ultimate-singles,867587,GatorLAN Spring 2026,1772906400,COMPLETED,C,Florida,March 7th,228
+1534264,Singles,tournament/stadium-2-maruchan-gaming-series/event/singles,867700,STADIUM 2 MARUCHAN GAMING SERIES,1769965200,COMPLETED,B,Central Mexico (Mexico City),February 1st,180
+1534674,1v1 Ultimate (FULL BO5),tournament/le-parthenon-6/event/1v1-ultimate-full-bo5,867887,Le Parthenon #6,1773477000,COMPLETED,C,Southern France,March 14th,160
+1535996,Ultimate Singles (Saturday + Sunday),tournament/citadel-asks-wtdsa-newunderstandingsmakebetterexecutionreachable-takewhatopp/event/ultimate-singles-saturday-sunday,868516,Citadel asks: WTDSA? NewUnderstandingsMakeBetterExecutionReachable. TakeWhatOpp!,1794668400,COMPLETED,S,Great Lakes West (Michigan),November 14th-15th,392
+1536021,SSBU Singles 1v1,tournament/high-voltage-overload-3/event/ssbu-singles-1v1,868523,High Voltage Overload #3,1772838000,COMPLETED,C,West Germany,March 7th,128
+1536477,Ultimate Singles,tournament/clutch-united-mayhem-ix/event/ultimate-singles,868752,CLUTCH UNITED MAYHEM IX,1772233200,COMPLETED,C,South Germany,February 28th,77
+1537115,予選あり1on1トーナメント,tournament/66-sp-4/event/1on1,869078,第66回スマバトSP,1770427800,COMPLETED,A,Kansai (Osaka Prefecture),February 7th,307
+1537448,Singles,tournament/back-to-school-ranked/event/singles,869225,Back To School - Ranked,1769356800,COMPLETED,C,El Salvador,January 25th,110
+1537501,Super Smash Bros. Ultimate,tournament/blink-respawn-2026/event/super-smash-bros-ultimate,869254,BLINK RESPAWN 2026,1780754400,COMPLETED,B,Dominican Republic,June 6th-7th,226
+1537964,Ultimate Singles,tournament/prodigy-classic-viii/event/ultimate-singles,869432,Prodigy Classic VIII,1772920800,COMPLETED,C,New England (Massachusetts),March 7th,83
+1538063,Ultimate Singles,tournament/okay-this-is-epping-45/event/ultimate-singles,869484,Okay this is Epping #45,1769212800,COMPLETED,C,New South Wales,January 24th,80
+1538157,1on1,tournament/sp13-2/event/1on1,869535,りぷぶらSP13,1772244000,COMPLETED,C,Chūbu (Shizuoka Prefecture),February 28th,105
+1538653,Ultimate Singles,tournament/best-of-the-west-iv-meteor-crash/event/ultimate-singles,869781,Best of the West IV: Meteor Crash,1776546000,COMPLETED,B,Northwest Mexico (Sonora),April 18th-19th,153
+1540367,[MAIN] 1v1 SSBU,tournament/smashdown-the-new-challengers/event/main-1v1-ssbu,870683,SmashDown : The New Challengers,1780734600,COMPLETED,C,Northwest France,June 6th,106
+1541816,Singles Tournament,tournament/impact-major-2-5/event/singles-tournament,871492,IMPACT MAJOR#2.5,1770768000,COMPLETED,B+,Kantō (Tokyo Prefecture),February 11th,128
+1543251,ULTIMATE SINGLES,tournament/heartbreakers-7-ctx-smash-showdown-200-pot-bonus/event/ultimate-singles,872274,Heartbreakers 7 - CTX Smash Showdown ($200 POT BONUS),1771790400,COMPLETED,C,Texas,February 22nd,106
+1543502,Ultimate Singles,tournament/floating-point-2026/event/ultimate-singles,872402,Floating Point 2026,1777077000,COMPLETED,B,New South Wales,April 24th-26th,162
+1543556,Ultimate Singles,tournament/l-ltim-acte/event/ultimate-singles,872425,L'Últim Acte,1774686600,COMPLETED,C,North Spain,March 28th,151
+1544857,Smash Ultimate Singles,tournament/ct-gamercon-2026-game-underground-tournaments/event/smash-ultimate-singles,699377,CT GamerCon 2026 Game Underground Tournaments,1773511200,COMPLETED,B,New England (Connecticut),March 14th-15th,143
+1545738,Ultimate Singles,tournament/breach-2026-256-player-cap/event/ultimate-singles,873560,BREACH 2026 | 256 PLAYER CAP |,1784397600,COMPLETED,C,Heartland South (Missouri),July 18th,173
+1545939,Ultimate singles,tournament/stis-2026-i/event/ultimate-singles,873668,Östis 2026 I,1774688400,COMPLETED,C,Finland,March 28th,63
+1546094,SSBU Singles,tournament/level-up-breakout-2026/event/ssbu-singles,873776,LEVEL UP: BREAKOUT 2026,1779525000,COMPLETED,C,Austria,May 23rd-24th,117
+1547464,Singles,tournament/to-win-5/event/singles,874454,TO WIN#5,1770422400,COMPLETED,C,Kantō (Tokyo Prefecture),February 7th,64
+1547470,Ultimate single,tournament/time-to-shine-9/event/ultimate-single,874459,Time To Shine,1772272800,COMPLETED,C,Belgium,February 28th,109
+1548941,Ultimate Singles,tournament/borealis-comet/event/ultimate-singles,875190,Borealis Comet,1793458800,COMPLETED,C,Venezuela,October 31st,126
+1549009,Ultimate Singles,tournament/clutch-up-2026/event/ultimate-singles,867320,Clutch Up 2026,1775934000,COMPLETED,C,Great Lakes West (Wisconsin),April 11th,156
+1549816,Singles,tournament/lca-tri-mensual-haru-san/event/singles,875665,LCA Tri-Mensual Haru 春 (San) 三,1772899200,COMPLETED,C,North Central Mexico (Querétaro),March 7th,86
+1550361,Ultimate Singles,tournament/patchwork-2026-a-love-letter/event/ultimate-singles,875919,Patchwork 2026: A Love Letter,1781976600,COMPLETED,B+,Carolinas (North Carolina),June 19th-21st,302
+1550399,singles tournament,tournament/leadd-3/event/singles-tournament,875942,LEADD+3,1775260800,COMPLETED,B,Tōhoku (Miyagi Prefecture),April 4th,115
+1550693,Singles,tournament/no-tech-zone-2026/event/singles,876108,No Tech Zone 2026,1778911200,COMPLETED,B,Italy,May 16th-17th,172
+1550864,RS184 Singles,tournament/riyadhsmashers-184-special-edition-esporttent/event/rs184-singles,876190,RiyadhSmashers 184 : Special Edition - ESportTent,1788444000,COMPLETED,C,Saudi Arabia,September 3rd-4th,61
+1552915,Ultimate Singles - Saturday - $1000 Cash Prize Pool,tournament/game-on-expo-2026/event/ultimate-singles-saturday-1000-cash-prize-pool,877229,Game On Expo 2026,1773518400,COMPLETED,C,Arizona,March 14th-15th,173
+1553493,Smash Ultimate Singles,tournament/escape-from-corneria-1/event/smash-ultimate-singles,877511,Escape From Corneria,1773511200,COMPLETED,B,Baja California,March 14th,16
+1554409,SPECIAL 1on1/ Ultimate Singles,tournament/weekly-smash-party-220/event/special-1on1-ultimate-singles,877949,Weekly Smash Party ～スマパ～ #220[拡大版],1771122600,COMPLETED,B+,Kantō (Tokyo Prefecture),February 15th,128
+1554683,Ultimate Singles,tournament/kings-of-hali-9/event/ultimate-singles,878093,Kings of Hali 9,1788613200,COMPLETED,C,Atlantic Canada (Nova Scotia),September 4th-6th,129
+1555657,Ultimate Singles Bracket,tournament/encore-smash-monthly-52-250-pot-bonus/event/ultimate-singles-bracket,878578,Encore Smash Monthly #52 - $250 Pot Bonus,1771689600,COMPLETED,C,Tristate (New York),February 21st,62
+1555919,Single,tournament/4-liao-yuan-4/event/single,878698,燎原4 (Liao Yuan 4),1774150200,COMPLETED,C,Southern China,March 22nd,77
+1556349,singles tournament,tournament/sp23/event/singles-tournament,878922,カリスマSP23,1774137600,COMPLETED,B+,Chūbu (Aichi Prefecture),March 22nd,192
+1557166,Ultimate Singles,tournament/oh-bai-toh-ri-4/event/ultimate-singles,879330,桜梅桃李 第肆幕/OH-BAI-TOH-RI 4,1775260800,COMPLETED,B+,Kansai (Osaka Prefecture),April 4th,208
+1557573,Singles,tournament/stock-of-love-ranked/event/singles,879519,Stock Of Love - Ranked,1772380800,COMPLETED,C,El Salvador,March 1st,109
+1557866,銭スマ#3,tournament/3-zenisuma03/event/3,879645,銭スマ#3/zenisuma03,1775869200,COMPLETED,C,Shikoku (Kagawa Prefecture),April 11th,67
+1557936,極冠/Kyokkan,tournament/13-kyokkan-13/event/kyokkan,879685,極冠#13/Kyokkan#13,1774663200,COMPLETED,C,Hokkaidō (Sapporo Prefecture),March 28th,112
+1558366,Smash Bros Ultimate,tournament/delfino-jam-99/event/smash-bros-ultimate,879910,DELFINO JAM 99,1772305200,COMPLETED,C,Central Mexico (Mexico City),February 28th,139
+1558857,Ultimate Singles,tournament/out-of-pools/event/ultimate-singles,880121,Out of Pools,1775937600,COMPLETED,B,British Columbia,April 11th,115
+1558907,Hawaii Esports Invitational 2026 SSBU Singles,tournament/vanta-hawaii-esports-invitational-2026/event/hawaii-esports-invitational-2026-ssbu-singles,880143,Vanta Hawaii Esports Invitational 2026,1771099200,COMPLETED,C,Hawaii,February 14th-15th,107
+1559135,Singles,tournament/most-wanted-4/event/singles,880247,Most Wanted 4,1783799100,COMPLETED,B,Southwest (Nevada),July 11th,146
+1559204,1v1 - Smash Bros Ultimate,tournament/paname-all-stars/event/1v1-smash-bros-ultimate,880282,PANAME ALL STARS,1772874000,COMPLETED,C,Central France,March 7th,128
+1559990,Ultimate Singles - Main Bracket,tournament/battle-of-bc-8-7/event/ultimate-singles-main-bracket,813487,Battle of BC 8,1780696800,COMPLETED,B+,British Columbia,June 6th-7th,383
+1560013,Ultimate Singles,tournament/on-tap-8-1/event/ultimate-singles,880689,ON TAP 8,1775934000,COMPLETED,C,I/G Southeast (Alabama),April 11th,64
+1560938,予選あり1on1トーナメント,tournament/67-sp-1/event/1on1,881127,第67回スマバトSP,1773451800,COMPLETED,A+,Kansai (Osaka Prefecture),March 14th,373
+1560955,Ult Singles,tournament/ichigocon-2026/event/ult-singles,881133,Ichigocon 2026,1786827600,COMPLETED,C,SoCal,August 15th,167
+1561279,Super Smash Bros. Singles Tournament,tournament/19-9/event/super-smash-bros-singles-tournament,881303,とんスマ#19,1777167000,COMPLETED,C,Tōhoku,April 26th,68
+1561990,Super Smash Bros. Ultimate,tournament/blink-respawn-m-xico-2026/event/super-smash-bros-ultimate,881673,BLINK RESPAWN MÉXICO 2026,1775923200,COMPLETED,B,Central Mexico (Mexico City),April 11th,192
+1563297,Ultimate Singles,tournament/chill-out-4-lucky-break-500-pot-bonus/event/ultimate-singles,882332,Chill Out 4: Lucky Break ($500 POT BONUS),1784991600,COMPLETED,B,Great Lakes East (Kentucky),July 25th,166
+1563655,Ultimate Singles,tournament/stable-connection-3/event/ultimate-singles,882343,Stable Connection,1775329200,COMPLETED,C,SoCal,April 4th,88
+1564556,Super Smash Bros. Ultimate 1on1 tournament,tournament/4-ikesuma-4/event/super-smash-bros-ultimate-1on1-tournament,882915,池スマ#4/Ikesuma#4,1777424400,COMPLETED,S,Kantō (Tokyo Prefecture),April 29th,256
+1564665,SSBU Singles - Switch (SATURDAY & SUNDAY),tournament/clashmania-2026/event/ssbu-singles-switch-saturday-sunday,882968,ClashMania 2026,1788598800,COMPLETED,A,Northwest France,September 4th-6th,351
+1564997,Smash Ultimate Singles,tournament/polarity-shift-heroes-vs-villains-1000-pot-bonus/event/smash-ultimate-singles,883135,Polarity Shift: Heroes Vs. Villains ($1000 Pot Bonus),1776020400,COMPLETED,C,Tristate (New Jersey),April 12th,76
+1565513,Ultimate Singles,tournament/salty-island-3/event/ultimate-singles,883396,Salty Island 3,1780754400,COMPLETED,C,Colombia,June 6th-7th,128
+1568159,Singles,tournament/to-win-6/event/singles,884705,TO WIN #6,1772931600,COMPLETED,B,Kantō (Tokyo Prefecture),March 8th,64
+1568272,Singles!,tournament/coliseo-smash-fix-1010/event/singles,884752,Coliseo Smash Fix 1010,1772902800,COMPLETED,C,Central Chile,March 7th,71
+1568830,Rech Experience - Super Smash Bros Ultimate,tournament/rech-experience-2026/event/rech-experience-super-smash-bros-ultimate,884976,Rech Experience 2026,1772294400,COMPLETED,C,Guatemala,February 28th,64
+1570063,Ultimate (Singles - 1v1) Saturday Only - $500 USD Pot Bonus,tournament/xtreme-fighters-showdown-2026/event/ultimate-singles-1v1-saturday-only-500-usd-pot-bonus,793177,Xtreme Fighters Showdown 2026,1792249200,COMPLETED,C,Texas,October 16th-17th,69
+1570863,Singles Pro,tournament/the-worst-15/event/singles-pro,885963,The Worst #15,1773615600,COMPLETED,B,Baja California,March 15th,212
+1571069,Ultimate Singles,tournament/1-000-prize-pot-the-bucha-brawl-2/event/ultimate-singles,886067,"($1,000 Prize Pot) The Bucha Brawl #2",1774735200,COMPLETED,C,SoCal,March 28th,50
+1571143,Smash Ultimate 1 vs 1,tournament/torneo-aniversario-la-perla/event/smash-ultimate-1-vs-1,886101,Torneo Aniversario La Perla,1774717200,COMPLETED,C,West Mexico (Jalisco),March 28th,128
+1572629,Ultimate Singles,tournament/origen-1/event/ultimate-singles,886834,ORIGEN,1783760400,COMPLETED,C,Central Spain,July 11th,146
+1573603,Smash Ultimate Singles,tournament/capcup-super-smash-bros-ultimate/event/smash-ultimate-singles,887289,CAPCUP Super Smash bros Ultimate,1777748400,COMPLETED,C,North Central Mexico,May 3rd,92
+1573665,Singles,tournament/2-173/event/singles,887326,銀工杯#2,1774018800,COMPLETED,B+,Kantō (Tokyo Prefecture),March 21st,196
+1574416,Smash Ultimate Singles,tournament/gamestar-xpo-con-kaycon/event/smash-ultimate-singles,884618,GameStar Xpo con Kaycon,1776535200,COMPLETED,C,Yucatán Peninsula (Mérida),April 18th-19th,127
+1574916,Super Smash Bros. Ultimate Singles,tournament/first-attack-2026-2/event/super-smash-bros-ultimate-singles,887933,First Attack 2026,1791039600,COMPLETED,C,Puerto Rico,October 4th,123
+1574995,Ultimate Singles,tournament/scrapyard-2026-sponsored-by-unt-dallas-200-potbonus/event/ultimate-singles,887949,Scrapyard 2026 | Sponsored by UNT Dallas ($200+ POTBONUS),1775325660,COMPLETED,C,Texas,April 5th,129
+1575009,Ultimate Singles,tournament/charity-at-the-roundtable-10-100-dollar-pot-bonus/event/ultimate-singles,887958,Charity at The Roundtable 10 | $100 Dollar Pot Bonus,1774713600,COMPLETED,C,Tristate (New Jersey),March 28th,51
+1575032,Ultimate Singles,tournament/300-in-pot-bonuses-dankstep-9-a-celebratory-tournament/event/ultimate-singles,887969,($300+ in Pot Bonuses) DankStep 9! A Celebratory Tournament!,1775336400,COMPLETED,C,New England (Connecticut),April 4th,83
+1575128,BIG LAGOON Ⅳ,tournament/big-lagoon-8/event/big-lagoon,888021,BIG LAGOON Ⅳ,1779490800,COMPLETED,C,Hokuriku (Niigata Prefecture),May 23rd,111
+1575373,Ultimate Singles,tournament/afterglow-18/event/ultimate-singles,887975,Afterglow,1781366400,COMPLETED,B,Southwest (Colorado),June 13th,146
+1576210,Singles Tournament,tournament/-2947/event/singles-tournament,888564,第一回もつカップ,1773972000,COMPLETED,C,Kantō (Tokyo Prefecture),March 20th,32
+1576640,Ultimate Singles,tournament/stargate-classic-3-up-to-1-000-pot-bonus/event/ultimate-singles,888753,"STARGATE CLASSIC #3 up to $1,000 Pot Bonus!!",1774047600,COMPLETED,C,Tristate (New Jersey),March 20th,109
+1576824,Ultimate Singles,tournament/citifest-2026/event/ultimate-singles,888869,Citifest 2026,1784970000,COMPLETED,C,North Spain (Catalonia),July 24th-26th,176
+1577934,Cafeteria Kings: Singles 1v1,tournament/cafeteria-cup-kings/event/cafeteria-kings-singles-1v1,889402,Cafeteria Cup Kings,1778166000,COMPLETED,B+,Kantō (Tokyo Prefecture),May 8th-9th,24
+1578086,Ultimate Singles,tournament/dawghack-2026/event/ultimate-singles,889455,Dawghack 2026,1776011400,COMPLETED,C,Georgia,April 12th,80
+1578263,Singles,tournament/vertex-style-2/event/singles,889530,Vertex Style #2,1775356200,COMPLETED,B+,Kantō (Tokyo Prefecture),April 5th,128
+1578854,Singles,tournament/summer-battle-ranked/event/singles,889799,Summer Battle - Ranked,1774195200,COMPLETED,C,El Salvador,March 22nd,116
+1578909,"SSBU Competitive Singles ($5,000 prize pool!) | SATURDAY PASS REQUIRED",tournament/summer-con-june-19th-21st-2026/event/ssbu-competitive-singles-5-000-prize-pool-saturday-pass-required,889820,"Summer Con: June 19th - 21st, 2026",1781978400,COMPLETED,C,Pacific Northwest (Washington),June 20th,112
+1579275,Smash Ultimate Singles,tournament/area-zero-11/event/smash-ultimate-singles,889968,Area Zero #11,1775894400,COMPLETED,C,Central Spain,April 11th,128
+1579294,SPECIAL 1on1/ Ultimate Singles,tournament/gen-4-0/event/special-1on1-ultimate-singles,889976,Gen 4.0,1777080600,COMPLETED,A+,Kantō (Tokyo Prefecture),April 25th,192
+1579629,Smash Ultimate Singles (Switch),tournament/sandia-showdown-2026/event/smash-ultimate-singles-switch,884870,Sandia Showdown 2026,1788022800,COMPLETED,C,Southwest (New Mexico),August 29th-30th,105
+1581097,Ultimate Singles Bracket,tournament/esm-invaded-53-ft-zomba-kola-mugen-ztn-and-250-pot-bonus/event/ultimate-singles-bracket,890854,"ESM Invaded #53 Ft. Zomba, Kola, Mugen, ZTN, and $250 pot bonus!",1773846000,COMPLETED,C,Tristate (New York),March 18th,65
+1582639,Ultimate Singles,tournament/fodlan-winds-x-lion-academy/event/ultimate-singles,891531,Fodlan Winds x Lion Academy,1774825200,COMPLETED,C,Baja California,March 29th,74
+1584316,Singles,tournament/3-133/event/singles,892297,銀工杯#3,1790125200,COMPLETED,B+,Kantō (Kanagawa Prefecture),September 23rd,142
+1586841,Ultimate Singles,tournament/king-2026/event/ultimate-singles,893528,King 2026,1778353200,COMPLETED,C,Tristate (New Jersey),May 9th,128
+1587311,SP 1on1トーナメント,tournament/51-10-kurobra51/event/sp-1on1,893764,第51回クロブラ10周年記念大会/神奈川スマブラ対戦会クロブラ/Kurobra51,1778889600,COMPLETED,A,Kantō (Kanagawa Prefecture),May 16th,256
+1587447,Singles,tournament/to-win-7/event/singles,893834,TO WIN#7,1774746000,COMPLETED,B,Kantō (Tokyo Prefecture),March 29th,64
+1587462,予選あり1on1トーナメント,tournament/68-sp-1/event/1on1,893846,第68回スマバトSP,1775957400,COMPLETED,A+,Kansai (Osaka Prefecture),April 12th,316
+1588825,Summit Singles,tournament/ontario-summit-2026-blazevitational/event/summit-singles,894398,Ontario Summit 2026 - Blazevitational,1782583200,COMPLETED,C,Ontario,June 27th,16
+1589797,Smash Ultimate Singles,tournament/the-after-party-t-a-p-500-pot-bonus/event/smash-ultimate-singles,894953,The After Party (T.A.P) ($500 POT BONUS!!!!),1783796400,COMPLETED,C,Tristate (Pennsylvania),July 11th,57
+1589883,Ultimate Singles,tournament/smash-bananza/event/ultimate-singles,894982,Smash Bananza,1779548400,COMPLETED,C,Venezuela,May 23rd,84
+1590489,Ultimate Singles,tournament/garden-brawl-2026/event/ultimate-singles,895273,Garden Brawl 2026,1783800000,COMPLETED,C,Tristate (New Jersey),July 11th,54
+1590673,Ultimate Singles,tournament/kiyarash-s-bday-bash/event/ultimate-singles,895360,Kiyarash's Bday Bash,1774488600,COMPLETED,C,SoCal,March 25th,12
+1591090,Ultimate Singles,tournament/gone-fishin-2-still-fishin/event/ultimate-singles,895559,Gone Fishin' 2: Still Fishin',1784361600,COMPLETED,B,Northern Ireland,July 18th-19th,128
+1591584,Luxembourg Super Spike,tournament/luxembourg-super-spike-2-mario-day-2026/event/luxembourg-super-spike,895802,Luxembourg Super Spike #2 - Mario Day 2026,1777716000,COMPLETED,C,Luxembourg,May 2nd,113
+1594479,Ultimate Singles,tournament/orion-monthly-10/event/ultimate-singles,897247,Orion Monthly #10,1776380400,COMPLETED,C,North Central Mexico,April 16th,104
+1595038,Singles Pro,tournament/the-worst-16-1/event/singles-pro,897477,The Worst #16,1777230000,COMPLETED,C,Baja California,April 26th,124
+1595770,SSBU Singles,tournament/power-esports-conference-player-staff-invitational/event/ssbu-singles,897774,Power Esports Conference Player/Staff Invitational,1776009600,COMPLETED,C,Southwest (Nevada),April 12th,46
+1596514,スマブラSP 1on1 トーナメント,tournament/innosuma-grand-2/event/sp-1on1,898119,INNOSUMA!! GRAND Ⅱ,1778976000,COMPLETED,B,Kansai (Osaka Prefecture),May 17th,85
+1598095,Singles 8PM,tournament/4o4-by-sh33rz-april-smash-monthly-grand-reopening/event/singles-8pm,898902,4o4 by Sh33rz: April Smash Monthly Grand Reopening!,1775779200,COMPLETED,C,Georgia,April 9th,47
+1598734,Smash Ultimate Singles - SATURDAY,tournament/rok-invasion/event/smash-ultimate-singles-saturday,899052,ROK Invasion,1782576000,COMPLETED,B,Florida,June 26th-28th,101
+1598757,Smash Ultimate Singles,tournament/citadel-presents-the-bowsery-15-100-monthly/event/smash-ultimate-singles,899065,Citadel Presents: The Bowsery #15 ($100 Monthly),1775602800,COMPLETED,C,Tristate (New York),April 7th,70
+1599652,Ultimate Pro,tournament/fodlan-court-i/event/ultimate-pro,899500,Fodlan Court I,1775948400,COMPLETED,C,Baja California,April 11th,39
+1599930,SMASH SINGLES,tournament/maruchan-gaming-series-talent-land-26/event/smash-singles,899613,MARUCHAN GAMING SERIES - TALENT LAND 26,1775754000,COMPLETED,C,Central Mexico (Mexico City),April 9th,130
+1602483,Ultimate Singles,tournament/trifulca-tropical-5/event/ultimate-singles,900892,Trifulca Tropical 5,1785574800,COMPLETED,B+,South Spain (Andalusia),July 31st-August 2nd,310
+1605820,Smash Ultimate Singles (1pm),tournament/efc-feria-del-mundo-anime-2026/event/smash-ultimate-singles-1pm,902437,eFC: Feria del Mundo Anime 2026,1784998800,COMPLETED,C,Dominican Republic,July 25th-26th,96
+1606285,singles tournament,tournament/sp24/event/singles-tournament,902664,カリスマSP24,1780189200,COMPLETED,B+,Chūbu (Aichi Prefecture),May 31st,190
+1607137,予選あり1on1トーナメント,tournament/69-sp-1/event/1on1,903068,第69回スマバトSP,1778376600,COMPLETED,S,Kansai (Osaka Prefecture),May 10th,319
+1607734,Singles,tournament/to-win-8/event/singles,903365,TO WIN#8,1777165200,COMPLETED,B,Kantō (Tokyo Prefecture),April 26th,69
+1608041,Zenkoku Yosen - Antofagasta,tournament/zenkoku-yosen-antofagasta/event/zenkoku-yosen-antofagasta,903539,Zenkoku Yosen - Antofagasta,1788012000,COMPLETED,C,North Chile,August 29th,70
+1608059,Zenkoku Yosen - Santiago,tournament/zenkoku-yosen-santiago/event/zenkoku-yosen-santiago,903546,Zenkoku Yosen - Santiago,1792850400,COMPLETED,C,Chile,October 24th,95
+1608475,Singles 7PM,tournament/4o4-by-sh33rz-smash-monthly-momocon-kickoff/event/singles-7pm,903752,4o4 by Sh33rz: Smash Monthly Momocon Kickoff,1779404400,COMPLETED,B,Georgia,May 21st,130
+1609778,Ultimate Singles,tournament/tgm-unlimited-2026/event/ultimate-singles,904390,TGM Unlimited 2026,1784973540,COMPLETED,C,West Germany (Rhineland-Palatinate),July 25th-26th,104
+1609876,CECC Smash Ultimate Singles OPEN BRACKET,tournament/cecc-may-madness-2026/event/cecc-smash-ultimate-singles-open-bracket,904426,CECC May Madness 2026,1777752000,COMPLETED,B+,Texas,May 2nd,139
+1610462,Singles - SSBU,tournament/hoplan-2026/event/singles-ssbu,904706,HopLan 2026,1784361600,COMPLETED,C,Northeast France,July 18th,106
+1612336,Ultimate Singles,tournament/ignition-400-ultimate-end/event/ultimate-singles,905549,Ignition #400: Ultimate End,1782342000,COMPLETED,B,Great Lakes West (Illinois),June 24th,355
+1613808,Singles - Super Smash Bros Ultimate,tournament/coliseo-gaming/event/singles-super-smash-bros-ultimate,906289,Coliseo Gaming,1777222800,COMPLETED,C,Guatemala,April 26th,95
+1614015,ULTIMATE SINGLES,tournament/heartbreakers-10-300-pot-bonus/event/ultimate-singles,906415,Heartbreakers 10 - ($300 POT BONUS),1780167600,COMPLETED,C,Texas,May 30th,119
+1614806,Ultimate - 1v1 Singles,tournament/supernova-2026/event/ultimate-1v1-singles,906802,Supernova 2026,1786114800,COMPLETED,S+,MD/VA (Maryland),August 6th-9th,1581
+1615914,Singles Tournament,tournament/-3021/event/singles-tournament,907327,第二回もつカップ,1777600800,COMPLETED,C,Kantō (Tokyo Prefecture),May 1st,20
+1616628,Ultimate Singles (SUN),tournament/genesis-black-at-guildhouse-2026/event/ultimate-singles-sun,907677,GENESIS: BLACK at Guildhouse 2026,1788116400,COMPLETED,C,Northern California,August 29th-30th,123
+1617175,Ultimate Styling Singles,tournament/risingstyles-9na-edici-n-torneo-en-la-frikiplaza-torneo-mensual/event/ultimate-styling-singles,907922,RisingStyles #9na Edición - Torneo en la FRIKIPLAZA - TORNEO MENSUAL,1778871600,COMPLETED,C,Central Mexico (Mexico City),May 15th,89
+1617482,Ultimate Singles,tournament/phoenix-s-embers/event/ultimate-singles,908056,Phoenix´s Embers,1783785600,COMPLETED,C,Chile,July 11th-12th,64
+1617579,Ultimate Styling Singles,tournament/risingstyles-10ma-edici-n-torneo-en-la-frikiplaza-torneo-mensual/event/ultimate-styling-singles,908106,RisingStyles #10ma Edición - Torneo en la FRIKIPLAZA - TORNEO MENSUAL,1782500400,COMPLETED,C,Central Mexico (Mexico City),June 26th,75
+1617612,Ultimate Singles,tournament/cyl-games-show-2026/event/ultimate-singles,908132,CyL Games Show 2026,1780736400,COMPLETED,C,North Spain,June 6th,66
+1618505,Ultimate Singles,tournament/code-trippin/event/ultimate-singles,908577,Code Trippin',1782583200,COMPLETED,C,I/G Southeast (Alabama),June 27th,111
+1619466,Super Smash Bros. Ultimate (Switch),tournament/ultimate-fighting-arena-2026-2/event/super-smash-bros-ultimate-switch,904086,Ultimate Fighting Arena 2026,1789200000,COMPLETED,A+,Central France,September 11th-13th,492
+1619708,Singles,tournament/torneo-mercado-san-miguelito/event/singles,909155,Torneo - Mercado San Miguelito,1779638400,COMPLETED,C,El Salvador,May 24th,285
+1622014,KOWLOON_SP,tournament/kowloon-18/event/kowloon_sp,910195,九龍-KOWLOON-#18,1784338200,COMPLETED,A,Kyūshū (Fukuoka Prefecture),July 18th,388
+1623476,Ultimate Singles (192 ENTRANT CAP),tournament/show-me-your-moves-26/event/ultimate-singles-192-entrant-cap,910945,Show Me Your Moves '26,1791046800,COMPLETED,B,Great Lakes West (Illinois),October 3rd,192
+1623659,1v1 - Three Hord Series,tournament/three-hord-series-edition-2/event/1v1-three-hord-series,911031,Three Hord Series Edition 2,1783753200,COMPLETED,B,Central France,July 11th,120
+1623730,singles,tournament/project-x-4-fiesta-en-la-piscina/event/singles,911081,Project X #4 Fiesta en la Piscina,1787389200,COMPLETED,C,Central Spain,August 22nd,137
+1624126,Ultimate Singles,tournament/amerike-road-to-s-factor-x3/event/ultimate-singles,911264,Amerike: Road to S Factor X3,1779475500,COMPLETED,C,East Mexico (Puebla),May 22nd,99
+1626784,1on1 Main event,tournament/31-11/event/1on1-main-event,912572,第31回　兵庫対戦会,1780794000,COMPLETED,C,Kansai (Hyogo Prefecture),June 7th,97
+1627263,Singles Tournament,tournament/impact-major-3/event/singles-tournament,912790,IMPACT MAJOR#3,1781402400,COMPLETED,A+,Kantō (Tokyo Prefecture),June 14th,192
+1628034,Ultimate Singles Bracket,tournament/encore-smash-monthly-56-250-pot-bonus/event/ultimate-singles-bracket,913198,Encore Smash Monthly #56 - $250 Pot Bonus,1780758000,COMPLETED,C,Tristate,June 6th,63
+1628611,Ultimate Singles,tournament/manoa-monthlies-100/event/ultimate-singles,913497,Manoa Monthlies 100,1783814400,COMPLETED,B,Hawaii,July 10th-12th,112
+1629767,Badawi,tournament/badawi-6/event/badawi,914058,Badawi#6,1784941200,COMPLETED,C,Hokuriku (Toyama Prefecture),July 25th,90
+1630097,Smash Ultimate Singles [A: 3pm/B: 5pm],tournament/citadel-presents-the-bowsery-we-threw-a-regional-500-pot-bonus/event/smash-ultimate-singles-a-3pm-b-5pm,914262,"Citadel Presents: The Bowsery ""We Threw A Regional"" ($500 Pot Bonus)",1782576000,COMPLETED,B,Tristate (New York),June 27th,131
+1630488,AbsoluteSmash#1（アブスマ）,tournament/absolute-smash-1/event/absolutesmash-1,914462,ABsolute Smash #1（アブスマ）,1784512800,COMPLETED,B+,Kantō (Saitama Prefecture),July 20th,220
+1630614,Ultimate Singles,tournament/fusion-300/event/ultimate-singles,914543,Fusion #300,1782169200,COMPLETED,B,Tristate (New Jersey),June 22nd,128
+1632234,GOKUSUMA SP5,tournament/sp5-2/event/gokusuma-sp5,915331,ゴクスマSP5,1789178400,COMPLETED,C,Chūbu (Aichi Prefecture),September 12th,111
+1632519,Smash Ultimate - 1vs1,tournament/elevate-2-2/event/smash-ultimate-1vs1,915482,Elevate #2,1782550800,COMPLETED,C,West Germany,June 27th-28th,200
+1633259,Singles,tournament/dereikos-sein-geburtstags-rumble/event/singles,915876,DerEikos sein Geburtstags Rumble,1786784400,COMPLETED,C,West Germany,August 15th,72
+1633341,Rus Mall - UFF Singles,tournament/uff-rus-mall/event/rus-mall-uff-singles,915928,UFF - Rus Mall,1781456400,COMPLETED,C,Guatemala,June 14th,60
+1634012,予選あり1on1トーナメント,tournament/70-sp-1/event/1on1,916254,第70回スマバトSP,1782523800,COMPLETED,A,Kansai (Osaka Prefecture),June 27th,305
+1635496,Smash Ultimate Singles ($10 Entry),tournament/the-big-cheese-6-south-australian-smash-fgc-major/event/smash-ultimate-singles-10-entry,916952,The Big Cheese 6 - South Australian Smash & FGC Major,1790386200,COMPLETED,C,South Australia,September 26th-27th,106
+1635934,Ultimate Singles,tournament/davofest-3-hot-gnw-summer/event/ultimate-singles,917130,Davofest 3: Hot GNW Summer,1781463600,COMPLETED,C,New England (Massachusetts),June 14th,73
+1636160,Ultimate Singles,tournament/to-get-off-3/event/ultimate-singles,917269,to get off 3,1789270200,COMPLETED,C,Kantō (Tokyo Prefecture),September 12th,47
+1636778,Ultimate Singles,tournament/95-kings-of-fields-6/event/ultimate-singles-3,878671,95 Kings of Fields #6,1780131600,COMPLETED,A,Central France (Île-de-France),May 30th-31st,446
+1636947,Singles Pro,tournament/the-worst-18/event/singles-pro,917671,The Worst #18,1782064800,COMPLETED,C,Baja California,June 21st,125
+1637265,singles tournament,tournament/sp25-1/event/singles-tournament,917832,カリスマSP25,1781395200,COMPLETED,C,Chūbu (Aichi Prefecture),June 14th,117
+1638833,Super Smash Bros. Ultimate Singles,tournament/manila-madness-5/event/super-smash-bros-ultimate-singles,897338,Manila Madness 5,1789786800,COMPLETED,C,Philippines,September 19th-20th,46
+1639359,Ultimate single,tournament/time-to-shine-2-1/event/ultimate-single,918890,Time To Shine #2,1790409600,COMPLETED,B,Belgium,September 26th,154
+1640297,SP 1on1トーナメント,tournament/52-kurobra52/event/sp-1on1,919380,第52回クロブラ/神奈川スマブラ対戦会クロブラ/Kurobra52,1784332800,COMPLETED,B,Kantō (Kanagawa Prefecture),July 18th,146
+1643603,シングルストーナメント/Singles,tournament/seibugeki/event/singles,920972,西武撃 / Seibugeki #拾玖﹅伍,1783814400,COMPLETED,S,Kantō (Tokyo Prefecture),July 12th,315
+1645277,Ultimate Singles,tournament/on-tap-9-1/event/ultimate-singles,921794,On Tap 9,1784401200,COMPLETED,C,I/G Southeast (Alabama),July 18th,64
+1645515,Singles,tournament/to-win-10/event/singles,921903,TO WIN#10,1782003600,COMPLETED,C,Kantō (Tokyo Prefecture),June 21st,44
+1646668,Super Smash Bros. Ultimate - Singles - Main Bracket,tournament/southeast-game-exchange-2026/event/super-smash-bros-ultimate-singles-main-bracket,921941,Southeast Game Exchange 2026,1784394000,COMPLETED,C,Carolinas (South Carolina),July 17th-19th,96
+1647645,Main Event (Invitational),tournament/casa-dell-eternit/event/main-event-invitational,922930,Casa Dell’Eternità,1782468000,COMPLETED,C,Qatar,June 26th-27th,16
+1648219,Primer Round! (Singles),tournament/fight-night-3-recovery/event/primer-round-singles,923221,Fight Night #3: Recovery!,1781996400,COMPLETED,C,Central Mexico (México),June 20th,36
+1648718,シングルストーナメント / Singles,tournament/sp13-umeburasp13/event/singles,923464,ウメブラSP13 / UmeburaSP13,1789871400,COMPLETED,S+,Kantō (Tokyo Prefecture),September 20th-21st,952
+1649473,渋谷大乱/SHIBUYA DAIRAN,tournament/shibuya-dairan-first-strike/event/shibuya-dairan,923864,渋谷大乱 第一陣/SHIBUYA DAIRAN -First Strike-,1787360400,COMPLETED,A,Kantō (Tokyo Prefecture),August 22nd,256
+1649479,極冠/Kyokkan,tournament/15-kyokkan-15/event/kyokkan,923873,極冠#15/Kyokkan#15,1785549600,COMPLETED,C,Hokkaidō,August 1st,104
+1650072,Main Competition,tournament/moredo-3/event/main-competition,924158,魔斗MoreDo#3,1786154400,COMPLETED,C,Eastern China,August 8th,100
+1650110,Singles,tournament/chupefest-2-papoi-edition-powered-by-fsc/event/singles,924173,Chupefest 2 Papoi edition powered by FSC,1787439600,COMPLETED,C,Central Mexico (Mexico City),August 22nd,82
+1650373,Singles,tournament/pound-cake/event/singles,924264,Pound Cake,1792261800,COMPLETED,C,Colombia,October 18th,150
+1651150,grand slum,tournament/-3119/event/grand-slum,924661,第１９回グランドスラム,1786752000,COMPLETED,S,Chūbu (Aichi Prefecture),August 15th,488
+1652984,🏆 Ultimate Singles,tournament/the-lastdose2sel/event/ultimate-singles,925577,The LastDose2Sel,1794042000,COMPLETED,B,Southern France,November 7th,256
+1653678,Ultimate Singles,tournament/ecr-tournament-2/event/ultimate-singles,925903,ECR TOURNAMENT 2,1786172400,COMPLETED,C,Southern France,August 8th,120
+1653704,Ultimate Singles,tournament/couch-warriors-vic-july-2026-smash-ranking-battle/event/ultimate-singles,925920,Couch Warriors Vic July 2026 Smash Ranking Battle,1783135800,COMPLETED,C,Victoria,July 4th,72
+1654357,Ultimate Singles,tournament/dat-blastzone-34/event/ultimate-singles,926247,DAT BlastZone 34,1787389200,COMPLETED,B,Southern England,August 22nd,166
+1654902,Ultimate Singles,tournament/big-nest-fall-2026/event/ultimate-singles,926494,Big NEST Fall 2026,1791741600,COMPLETED,B,New England (Massachusetts),October 11th,120
+1655194,Smash Ultimate - Singles (192 ENTRANT CAP),tournament/oneanime-2026/event/smash-ultimate-singles-192-entrant-cap,899681,OneAnime 2026,1794682800,COMPLETED,C,Southwest (Utah),November 14th,170
+1655823,Singles Pro,tournament/the-worst-19/event/singles-pro,926936,The Worst #19,1783879200,COMPLETED,C,Baja California,July 12th,104
+1656228,予選あり1on1トーナメント,tournament/71-sp-1/event/1on1,927161,第71回スマバトSP,1783734000,COMPLETED,A,Kansai (Osaka Prefecture),July 11th,249
+1656478,Singles Tournament,tournament/3-145/event/singles-tournament,927311,第3回もつカップ,1783130400,COMPLETED,B,Kantō (Tokyo Prefecture),July 4th,24
+1656500,Singles Tournament,tournament/impact-major-4/event/singles-tournament,927324,IMPACT MAJOR#4,1785632400,COMPLETED,A,Kantō (Tokyo Prefecture),August 2nd,202
+1657277,Ultimate Singles,tournament/the-graveyard-2026/event/ultimate-singles,927731,The Graveyard 2026,1792850400,COMPLETED,C,Ontario,October 24th,123
+1657918,SSBU Singles,tournament/lost-city-atlantis-resorts/event/ssbu-singles,928034,Lost City @ Atlantis Resorts,1793979000,COMPLETED,C,Bahamas,November 7th,31
+1659077,BIG LAGOON with 銭スマ,tournament/big-lagoon-with/event/big-lagoon-with,928638,BIG LAGOON with 銭スマ,1787360400,COMPLETED,B+,Shikoku (Kagawa Prefecture),August 22nd,151
+1659808,Theodasium 2026 top 64,tournament/theodasium-2026/event/theodasium-2026-top-64,921745,Theodasium 2026,1792310400,COMPLETED,B,Central France,October 17th-18th,64
+1660860,Train Singles Volume 3,tournament/smash-train-3/event/train-singles-volume-3,929541,Smash Train #3,1791055800,COMPLETED,C,North Central Mexico (Aguascalientes),October 3rd,128
+1660866,Ultimate Singles,tournament/vic-seekers-1/event/ultimate-singles,925934,Vic-Seekers #1,1787970600,COMPLETED,B+,Kantō (Tokyo Prefecture),August 29th,199
+1661016,Singles,tournament/the-bigshow-monthly-2-camino-al-torneo-legendario/event/singles,929624,The BigShow Monthly #2 : Camino al torneo legendario,1783890000,COMPLETED,C,Central Mexico (Mexico City),July 12th,40
+1661597,Ultimate Singles,tournament/platfight-gaming-championships-2026/event/ultimate-singles,919405,Platfight Gaming Championships 2026,1792263600,COMPLETED,C,Alberta,October 16th-18th,91
+1662659,Ultimate Singles,tournament/ingobernable-1-nueva-sangre/event/ultimate-singles,930417,Ingobernable #1 - Nueva Sangre,1783792800,COMPLETED,C,Central Mexico (México),July 11th,78
+1662683,Ultimate Singles,tournament/prodigy-classic-x/event/ultimate-singles,930443,Prodigy Classic X,1790454600,COMPLETED,C,New England (Massachusetts),September 26th,147
+1663749,Ultimate Singles Bracket,tournament/encore-smash-monthly-57-250-pot-bonus/event/ultimate-singles-bracket,930985,Encore Smash Monthly #57 - $250 Pot Bonus,1785639600,COMPLETED,C,Tristate (New York),August 1st,56
+1664354,Ultimate Singles,tournament/socal-house-neo-edition/event/ultimate-singles,931275,SoCal House (Neo Edition),1783566000,COMPLETED,C,SoCal,July 8th,12
+1664815,Single,tournament/6-dian-bing-6/event/single,931516,粉碎之旅——点兵6（Dian Bing 6）,1786852800,COMPLETED,C,Southern China,August 16th,66
+1666584,1on1,tournament/sp15-2/event/1on1,932393,りぷぶらSP15,1786154400,COMPLETED,C,Chūbu (Shizuoka Prefecture),August 8th,84
+1668948,Smash Ultimate,tournament/versus-experience-anime-india-mumbai-2026/event/smash-ultimate,933622,Versus Experience - ANIME INDIA MUMBAI 2026,1787985000,COMPLETED,C,Other India (Maharashtra),August 28th-30th,78
+1669319,Round Robin into Top 24 Bo5,tournament/team-wex-invitational-1100-prize-pot/event/round-robin-into-top-24-bo5,933790,Team Wex Invitational ($1100 Prize Pot!),1786766400,COMPLETED,C,Tristate (New York),August 15th,24
+1669781,ULTIMATE SINGLES,tournament/super-heartbreakers-1-year-anniversary-special/event/ultimate-singles,934026,SUPER Heartbreakers (1-Year Anniversary Special),1787425200,COMPLETED,C,Texas,August 22nd-23rd,129
+1669950,"Smash singles ""Gamer Day""",tournament/gamer-day-by-pizza-hut-merida-ft-kaycon/event/smash-singles-gamer-day,934096,"GAMER DAY ""BY PIZZA HUT "" MERIDA FT KAYCON",1788033600,COMPLETED,C,Yucatán Peninsula (Yucatán),August 29th,137
+1671132,Kurobra/SP 1on1トーナメント,tournament/53-kurobra53/event/kurobra-sp-1on1,934675,第53回クロブラ/神奈川スマブラ対戦会クロブラ/Kurobra53,1788570000,COMPLETED,B,Kantō (Kanagawa Prefecture),September 5th,185
+1671428,Ultimate Singles,tournament/ascension-v-2/event/ultimate-singles,934822,Ascension V,1792254600,ACTIVE,C,Southwest (Arizona),October 17th,169
+1672309,Ultimate Singles,tournament/battle-of-z-ouch-unbound/event/ultimate-singles,935259,Battle of Z : Ouch Unbound,1790539200,COMPLETED,B,Quebec,September 27th,137
+1672480,スマブラSP 1on1 トーナメント,tournament/innosuma-grand-3/event/sp-1on1,935343,INNOSUMA!! GRAND Ⅲ,1790388000,COMPLETED,C,Kansai (Osaka Prefecture),September 26th,55
+1672570,シングルストーナメント/Singles,tournament/-3163/event/singles,935393,仁義 -志-,1791594000,COMPLETED,A,Kantō (Chiba Prefecture),October 10th,223
+1672939,Singles Tournament,tournament/impact-major-5/event/singles-tournament,935582,IMPACT MAJOR#5,1788652800,COMPLETED,B+,Kantō (Tokyo Prefecture),September 6th-18th,183
+1673080,Ultimate Singles,tournament/the-bigger-show-1/event/ultimate-singles,932236,The Bigger Show #1,1786818600,COMPLETED,B,Central Mexico (México),August 15th,98
+1673607,SSBU 1V1,tournament/downtown-mashers-by-the-keep-it-chill-team/event/ssbu-1v1,934909,Downtown Mashers by the Keep it Chill Team ❄️,1789239600,COMPLETED,C,British Columbia (Washington),September 12th,92
+1673718,Singles Tournament,tournament/grand-wars-3-maesuma-grand-wars-3/event/singles-tournament,935968,マエスマ'GRAND WARS#3 / Maesuma'GRAND WARS#3,1788053400,COMPLETED,S,Kansai (Osaka Prefecture),August 30th,374
+1676756,Ultimate Styling Singles,tournament/risingstyles-12ava-edici-n-torneo-en-la-frikiplaza-torneo-mensual/event/ultimate-styling-singles,937459,RisingStyles #12ava Edición - Torneo en la FRIKIPLAZA - TORNEO MENSUAL,1787943600,COMPLETED,C,Central Mexico (Mexico City),August 28th,70
+1677094,予選あり1on1トーナメント,tournament/72-sp-1/event/1on1,937614,第72回スマバトSP,1787967600,COMPLETED,A+,Kansai (Osaka Prefecture),August 29th,318
+1678082,Ultimate singles,tournament/cygnus-2/event/ultimate-singles,938078,Cygnus 2,1789815600,COMPLETED,C,Northeast France,September 19th,95
+1679738,Ultimate Singles,tournament/alpine-arena-summer-edition/event/ultimate-singles,938866,Alpine Arena - Summer Edition,1788638400,COMPLETED,C,Pacific Northwest (British Columbia),September 5th,80
+1679749,Ultimate Singles,tournament/cross-slasher-3/event/ultimate-singles,937135,Cross Slasher 3,1792263600,COMPLETED,C,Great Lakes West (Wisconsin),October 17th,163
+1680201,Singles Pro,tournament/the-worst-20/event/singles-pro,939094,The Worst #20,1787508000,COMPLETED,C,Baja California,August 23rd,110
+1680451,Ultimate Singles,tournament/center-stage-2026-1/event/ultimate-singles,939224,Center Stage 2026,1794675600,COMPLETED,C,Paraguay,November 14th-15th,103
+1682176,Ultimate Singles,tournament/ram-rampage-twilight-1/event/ultimate-singles,940039,Ram Rampage Twilight,1794078000,COMPLETED,C,MD/VA (Virginia),November 7th,106
+1682422,Ultimate Singles ($100 pot bonus),tournament/smashcade-2-4/event/ultimate-singles-100-pot-bonus,940145,SmashCade 2,1792335600,COMPLETED,C,Upstate New York,October 18th,57
+1682756,Tournoi principal Smash Bros (1v1),tournament/le-lobby/event/tournoi-principal-smash-bros-1v1,940274,Le Lobby,1791622800,COMPLETED,C,Central France,October 10th,97
+1684408,Ultimate Singles,tournament/key-to-victory-2-reunion/event/ultimate-singles,941100,Key to Victory! #2 – Reunion,1791021600,COMPLETED,C,South Germany,October 3rd,150
+1687524,ULTIMATE Singles,tournament/legends7/event/ultimate-singles,942547,LEGENDS7­,1792857600,COMPLETED,B+,El Salvador,October 24th-25th,343
+1690991,Ultimate Singles,tournament/den-of-dragons-the-beast-s-apocalypse/event/ultimate-singles,944282,Den of Dragons: The Beast's Apocalypse,1793437200,COMPLETED,C,Northern England,October 31st,112
+1692541,Ultimate Singles,tournament/ingobernable-2-los-d-as-despu-s-de-la-batalla/event/ultimate-singles,945005,Ingobernable #2 Los días después de la batalla,1788030000,COMPLETED,C,Central Mexico (Mexico City),August 29th,62
+1692640,Singles,tournament/the-legend-of-nrw-cup-8/event/singles,945056,The Legend of NRW Cup 8,1794654000,COMPLETED,C,West Germany,November 14th,129
+1693593,ULTIMATE SINGLES,tournament/heartbreakers-14-ctx-showdown/event/ultimate-singles,945528,Heartbreakers 14 - CTX SHOWDOWN,1790535600,COMPLETED,C,Texas,September 27th,107
+1693653,Chapin League - Singles,tournament/chapin-league/event/chapin-league-singles,945549,Chapin League,1787504400,COMPLETED,C,Guatemala,August 23rd,105
+1694556,Ultimate Singles Bracket,tournament/encore-smash-monthly-59-250-pot-bonus/event/ultimate-singles-bracket,946009,Encore Smash Monthly #59 - $250 Pot Bonus,1789833600,COMPLETED,C,Tristate (New York),September 19th,65
+1695203,Ultimate Singles ($1000 Pot Bonus),tournament/split-decision-1000-pot-bonus/event/ultimate-singles-1000-pot-bonus,946359,Split Decision ($1000 Pot Bonus),1794088800,COMPLETED,B,Georgia,November 7th,201
+1695218,Ultimate Singles,tournament/dialled-in/event/ultimate-singles,946365,Dialled In,1794074400,COMPLETED,B+,Pacific Northwest (British Columbia),November 7th,204
+1695873,Singles Ultimate,tournament/psx-horror-land/event/singles-ultimate,944262,PSX: Horror Land,1793491200,COMPLETED,C,Baja California,October 31st,138
+1695930,シングルス / Singles,tournament/sen-smash-sp-8/event/singles,946670,千スマ / Sen Smash SP #8,1791676800,COMPLETED,B,Kantō (Chiba Prefecture),October 11th,74
+1696048,Smash Ultimate Singles,tournament/encore-presents-blackout-1/event/smash-ultimate-singles,946726,Encore Presents: Blackout,1792864800,COMPLETED,B,Tristate (New York),October 24th,154
+1697454,Smash Ultimate Singles,tournament/area-zero-12/event/smash-ultimate-singles,947375,Area Zero #12,1790409600,COMPLETED,C,Central Spain,September 26th,125
+1698029,Ultimate Singles,tournament/rise-4/event/ultimate-singles,947659,RISE 4,1794054600,COMPLETED,C,Southern England,November 7th,112
+1698212,[SAT] Ultimate Singles,tournament/the-dsu-open-2026-1000-pot-bonus/event/sat-ultimate-singles,947757,The DSU Open 2026 ($1000 POT BONUS),1794684600,COMPLETED,C,Heartland North (South Dakota),November 14th,89
+1699051,Singles,tournament/kanaanvitational-14/event/singles,948170,KanaanVitational 14,1788615000,COMPLETED,C,Saudi Arabia,September 5th,20
+1700512,Singles Tournament,tournament/spfinal-okasumasp-18/event/singles-tournament,948886,岡スマSPFinal / OkasumaSP#18,1792281600,COMPLETED,C,Chūgoku (Okayama Prefecture),October 18th,128
+1700772,Ultimate Singles,tournament/le-sanctuaire-2026/event/ultimate-singles,949007,Le Sanctuaire 2026,1794650400,COMPLETED,C,Northeast France,November 14th,144
+1702406,予選あり1on1トーナメント,tournament/73-sp-1/event/1on1,949713,第73回スマバトSP,1790474400,COMPLETED,B+,Kansai (Osaka Prefecture),September 27th,281
+1702889,Ultimate Singles (96 Player Cap),tournament/top-deck-fall-festival-a-vandy-regional/event/ultimate-singles-96-player-cap,949951,"Top Deck: Fall Festival, A Vandy Regional",1791133200,COMPLETED,C,I/G Southeast (Tennesee),October 4th,96
+1703459,Singles Pro,tournament/the-worst-21/event/singles-pro,950245,The Worst #21,1789927200,COMPLETED,C,Baja California,September 20th,86
+1704865,渋谷大乱/SHIBUYA DAIRAN,tournament/shibuya-dairan-second-strike/event/shibuya-dairan,950954,渋谷大乱 第二陣/SHIBUYA DAIRAN -Second Strike-,1792287000,COMPLETED,A,Kantō (Tokyo Prefecture),October 18th,294
+1705024,Singles Tournament,tournament/4-118/event/singles-tournament,951022,第4回もつカップ,1789178400,COMPLETED,C,Kantō (Tokyo Prefecture),September 12th,20
+1707403,Festival Gamer - Ultimate Singles,tournament/festival-gamer-2026/event/festival-gamer-ultimate-singles,952139,Festival Gamer 2026,1790437500,COMPLETED,C,Guatemala,September 26th,134
+1707976,主赛事(Main Tournament),tournament/7-road-to-evolution/event/main-tournament,952392,王者之战7—任天堂明星大乱斗社区赛丨Road To Evolution,1793444400,COMPLETED,C,Southern China,October 30th-31st,65
+1711482,Ultimate Singles,tournament/battle-for-bryan-9-750-pot-bonus/event/ultimate-singles,954018,Battle for Bryan!!! 9 ($750 Pot Bonus!!!),1794074400,COMPLETED,C,Texas,November 7th,122
+1712563,Super Smash Bros. Singles Tournament,tournament/20-17/event/super-smash-bros-singles-tournament,954483,とんスマ#20,1792805400,COMPLETED,C,Tōhoku (Miyagi Prefecture),October 24th,93
+1712826,JQL: The Ascension,tournament/jenzo-s-quantum-league-the-ascension/event/jql-the-ascension,954627,Jenzo’s Quantum League: The Ascension,1790429400,COMPLETED,B,Qatar,September 26th,58
+1713430,Singles Tournament,tournament/impact-major-6/event/singles-tournament,954959,IMPACT MAJOR#6,1791763200,COMPLETED,B+,Kantō (Tokyo Prefecture),October 12th,142
+1713663,Smash Ultimate - 1vs1,tournament/elevate-3-2/event/smash-ultimate-1vs1,955082,Elevate #3,1793440800,COMPLETED,C,West Germany,November 1st,134
+1715369,知恵捨～チェスト～ #弐,tournament/-3236/event/super-smash-bros-ultimate-singles,955923,知恵捨〜チェスト〜 #弐,1792803600,COMPLETED,C,Kyūshū (Kagoshima Prefecture),October 24th,55
+1717244,SSBU singles,tournament/smash-next-1/event/ssbu-singles,956768,SMASH NEXT #1,1793421000,COMPLETED,B,Kantō (Tokyo Prefecture),October 31st,85
+1717257,Singles Tournament,tournament/grand-wars-4_-maesuma-grand-wars-4_okayama/event/singles-tournament,956800,マエスマ'GRAND WARS#4_岡山 / Maesuma'GRAND WARS#4_okayama,1794101400,COMPLETED,B,Chūgoku (Okayama Prefecture),November 8th,144
+1719301,Singles,tournament/virtuocity-battleground-qatar-super-smash-bros-ultimate/event/singles,957768,Virtuocity Battleground Qatar Super Smash Bros. Ultimate,1790510400,COMPLETED,B,Qatar,September 27th-28th,91
+1720590,ULTIMATE SINGLES,tournament/heartbreakers-15-ctx-showdown/event/ultimate-singles,958374,Heartbreakers 15 - CTX SHOWDOWN,1793563200,COMPLETED,C,Texas,November 1st,69
+1720986,予選あり1on1トーナメント,tournament/74-sp-2/event/1on1,958533,第74回スマバトSP,1792805400,COMPLETED,A,Kansai (Osaka Prefecture),October 24th,289
+1722693,Kurobra/SP 1on1トーナメント,tournament/54-kurobra54/event/kurobra-sp-1on1,959318,第54回クロブラ/神奈川スマブラ対戦会クロブラ/Kurobra54,1794013200,COMPLETED,B,Kantō (Kanagawa Prefecture),November 7th,179
+1725455,Ultimate Singles,tournament/the-big-invader-1/event/ultimate-singles,960674,The Big Invader #1,1792263600,COMPLETED,C,Central Mexico (México),October 17th,85
+1725722,1on1 tournament,tournament/-3255/event/1on1-tournament,960791,第６回あのあのブラザーズ,1794708000,COMPLETED,B,Chūbu (Aichi Prefecture),November 15th,188
+1727619,大会,tournament/jack-3/event/super-smash-bros-ultimate-singles,961619,郡スマJACK!!,1794103200,COMPLETED,C,Tōhoku (Fukushima Prefecture),November 8th,54
+1728997,Smash Ultimate Singles,tournament/chain-attack-50-homecoming/event/smash-ultimate-singles,962264,Chain Attack! #50: Homecoming,1794875400,COMPLETED,C,Great Lakes West (Illinois),November 16th,98
+1730003,Smash Bros Ultimate Singles,tournament/delfino-10-aniversario/event/smash-bros-ultimate-singles,962748,Delfino #10 Aniversario,1794164400,COMPLETED,C,Central Mexico (Mexico City),November 8th,125
+1730126,SPECIAL 1on1/ Ultimate Singles,tournament/weekly-smash-party-248/event/special-1on1-ultimate-singles,962820,Weekly Smash Party ～スマパ～ #248[拡大版],1792202400,COMPLETED,B,Kantō (Tokyo Prefecture),October 17th,98
+1734773,Smash Singles,tournament/smash-ultimate-vgs-2026/event/smash-singles,964880,Smash Ultimate VGS 2026,1792249200,COMPLETED,C,Venezuela,October 17th-18th,372
+1741544,Ultimate Singles,tournament/ingobernable-4-la-noche-de-brujas/event/ultimate-singles,968251,Ingobernable #4 La noche de brujas,1793404800,COMPLETED,C,Central Mexico (Mexico City),October 30th,24
+1741633,Singles,tournament/beesmash-big-7/event/singles,968309,渋谷BeeSmash BIG 7,1793671200,COMPLETED,C,Kantō (Tokyo Prefecture),November 3rd,73
+1744754,Singles Tournament,tournament/impact-major-7/event/singles-tournament,969786,IMPACT MAJOR#7,1794614400,COMPLETED,B+,Kantō (Tokyo Prefecture),November 14th,169
+1750010,Smash Ultimate 1 vs 1,tournament/torneo-mensual-halloween-edition-la-perla-13/event/smash-ultimate-1-vs-1,972248,Torneo Mensual Halloween Edition @ La Perla #13,1794074400,COMPLETED,C,West Mexico (Jalisco),November 7th,123
+1750490,SPECIAL 1on1/ Ultimate Singles,tournament/weekly-smash-party-251/event/special-1on1-ultimate-singles,972466,Weekly Smash Party ～スマパ～ #251 [拡大版/緊急回避会場],1794106800,COMPLETED,C,Kantō (Tokyo Prefecture),November 8th,26
+568468,Ultimate - Singles,tournament/omegacon-2026/event/ultimate-singles,242007,OmegaCon 2026,1794085200,COMPLETED,C,Baja California,November 7th,139

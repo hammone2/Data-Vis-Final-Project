@@ -1,0 +1,34 @@
+{
+  "methodology": {
+    "qualifying_tiers": [
+      "B+",
+      "A",
+      "A+",
+      "S",
+      "S+",
+      "P",
+      "SP"
+    ],
+    "excluded_tiers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "ranking_note": "Top 30 are derived from normalized placement across qualifying events, weighted by tier and log2(entrant count).",
+    "pick_unit": "one character selection by one player in one game"
+  },
+  "dataset_counts": {
+    "qualifying_events": 70,
+    "qualifying_event_entries": 26625,
+    "derived_players": 13234,
+    "top30_game_level_picks": 6250
+  },
+  "findings": {
+    "most_used_character": "Ryu",
+    "most_used_pick_share": 0.08224,
+    "top10_character_pick_share": 0.58368,
+    "characters_used_by_at_least_10_top30_players": 0,
+    "broadest_character": "Sonic",
+    "broadest_character_player_count": 4
+  }
+}
